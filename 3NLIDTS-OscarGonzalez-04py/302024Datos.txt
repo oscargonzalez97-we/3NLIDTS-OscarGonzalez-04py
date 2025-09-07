@@ -1,0 +1,14 @@
+Nombres: Oscar
+Apellidos: Mazariegos
+Edad: 19
+Estatura: 1.75
+Telefono: 9671211223
+Genero: Masculino
+
+Nombres: Oscar
+Apellidos: Mazariegos
+Edad: 19
+Estatura: 1.75
+Telefono: 9671132322
+Genero: Masculino
+
